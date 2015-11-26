@@ -55,7 +55,7 @@ Then, `RhythmicGridGenerator.generateRhythmicGrid(1280, '3x2', 12, 12, 12*1)` re
 
 Therefore, for current grid configuration only two rhythmic blocks are generated: 90x60 and 396x264. Actual grid width is 1212px with margins of 34px on both sides (1212 + 2*34 == 1280).
 
-Final rhythmic grid should look like this ([image url](../img/Width1280_Ratio3x2_Base12_Cols12_Gut12_Block90x60.png)):
+Final rhythmic grid should look like this ([image url](../wiki/img/Width1280_Ratio3x2_Base12_Cols12_Gut12_Block90x60.png)):
 
 ![Width1280_Ratio3x2_Base12_Cols12_Gut12_Block90x60.png](./img/Width1280_Ratio3x2_Base12_Cols12_Gut12_Block90x60.png)
 
